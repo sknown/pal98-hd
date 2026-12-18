@@ -1,11 +1,7 @@
 name: Emscripten CI
 
 on:
-  push:
-    branches: '*'
-    tags: 'v*'
-  pull_request:
-    branches: [ "master" ]
+  workflow_dispatch:
 
 jobs:
   build:
