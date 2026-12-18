@@ -298,6 +298,7 @@
     <ClCompile Include="..\adplug\mame_opls.cpp" />
     <ClCompile Include="..\adplug\nuked_opl.c" />
     <ClCompile Include="..\audio.c" />
+    <ClCompile Include="..\autoplay.c" />
     <ClCompile Include="..\aviplay.c" />
     <ClCompile Include="..\battle.c" />
     <ClCompile Include="..\ending.c" />
@@ -520,6 +521,7 @@
     <ClCompile Include="..\timidity\timidity.c" />
     <ClCompile Include="..\ui.c" />
     <ClCompile Include="..\uibattle.c" />
+    <ClCompile Include="..\uibattle_modern.c" />
     <ClCompile Include="..\uigame.c" />
     <ClCompile Include="..\util.c" />
     <ClCompile Include="..\video.c" />
@@ -718,6 +720,7 @@
     <ClInclude Include="..\scene.h" />
     <ClInclude Include="..\script.h" />
     <ClInclude Include="..\audio.h" />
+    <ClInclude Include="..\autoplay.h" />
     <ClInclude Include="..\sdl_compat\sdl_compat.h" />
     <ClInclude Include="..\text.h" />
     <ClInclude Include="..\timidity\common.h" />
@@ -732,6 +735,7 @@
     <ClInclude Include="..\timidity\timidity.h" />
     <ClInclude Include="..\ui.h" />
     <ClInclude Include="..\uibattle.h" />
+    <ClInclude Include="..\uibattle_modern.h" />
     <ClInclude Include="..\uigame.h" />
     <ClInclude Include="..\util.h" />
     <ClInclude Include="..\video.h" />
